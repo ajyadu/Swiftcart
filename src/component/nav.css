@@ -1,0 +1,63 @@
+nav {
+ 
+  display: flex;              /* 🔥 IMPORTANT */
+  align-items: center;        /* vertical alignment */
+  border-top: 1px solid black;
+  border-bottom: 1px solid black;
+  height: 50px;
+  width: 100%;
+}
+.leftside {
+  position: relative;   /* needed for dropdown */
+  margin-left: 20px;
+}
+
+.center {
+  display: flex;        /* 🔥 make links horizontal */
+  align-items: center;
+  gap: 200px;            /* spacing between links */
+  margin-left: 200px;    /* space after button */
+}
+
+.center a {
+  text-decoration: none;
+  color: black;
+  font-size: 16px;
+}
+
+.center a:hover {
+  color: green;
+}
+
+.itemDropdown {
+  position: absolute;
+  top: 45px;   /* just below button */
+  left: 0;
+  width: 250px;
+  background: rgb(251, 249, 249);
+  box-shadow: 5px 5px 15px rgba(0,0,0,0.2);
+  padding: 5px 0;
+}
+.itemDropdown li {
+ width : 100%;
+ list-style: none;
+  ;
+}
+
+.itemDropdown li button {
+  width: 100% !important;
+  text-align: center !important;
+  justify-content: flex-start !important;
+  /* color: black !important; */
+ text-transform: capitalize !important;
+ font-size: 14px !important;
+ padding: 10px 15px !important;
+
+} 
+
+.itemDropdown li button svg {
+ opacity: 0.7 !important;
+ margin-right: 8px !important;
+
+}
+

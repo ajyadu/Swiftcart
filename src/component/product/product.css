@@ -1,0 +1,43 @@
+img{
+    width: 80%;
+    height: 150px;
+    overflow: hidden;
+    object-fit: contain;
+}
+
+h2{
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 10px;
+
+}
+
+.btnContainer{
+    display: flex;
+    gap: 30px;
+    margin-top: 25px;
+    padding-left: 10px;
+}
+
+
+ 
+.btnContainer button:hover{
+    background-color: green;
+    color: white;
+}
+
+.price-fevorite{
+    display: flex;
+    gap :10px;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+    padding-right:12px;
+}
+
+
+
+.fevorite:hover{
+    background-color: green;
+    color: white;
+}

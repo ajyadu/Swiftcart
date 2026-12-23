@@ -1,0 +1,78 @@
+.hero {
+  position: relative;
+  z-index: -1;
+   padding-top: 10px;
+   padding-left: 50PX;
+   padding-right: 50PX;
+   
+   
+  width: 100%;
+  height: 65vh;
+ 
+}
+
+.slide {
+  /* position: absolute; */
+  height: 65vh;
+  width:100%;
+  display: flex;
+  object-fit:contain;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 80px;
+  color: white;
+  border: 1px solid black;
+   box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.5);
+
+  
+}
+
+/* Background images */
+.slide1 {
+  background: url('https://static.vecteezy.com/system/resources/thumbnails/008/601/839/small/online-shopping-background-design-free-vector.jpg') center/cover no-repeat;
+   background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.slide2 {
+  background: url('https://img.freepik.com/free-vector/electronics-store-twitter-header_23-2151168341.jpg?semt=ais_hybrid&w=740&q=80') center/cover no-repeat;
+
+   background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.slide3 {
+  background: url("https://img.freepik.com/free-vector/gradient-supermarket-twitch-banner_23-2149387927.jpg?semt=ais_hybrid&w=740&q=80") center/cover no-repeat;
+   
+  background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  
+}
+
+.slide4{
+  background: url("https://img.freepik.com/free-vector/world-vegan-day-sale-banner-template_23-2149741503.jpg")center/cover no-repeat;
+
+   background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.slide h1 {
+  font-size: 50px;
+}
+
+.slide p {
+  font-size: 20px;
+  margin: 10px 0;
+}
+
+.slide button {
+  width: 150px;
+  padding: 10px;
+  background: lightgreen;
+  border: none;
+  cursor: pointer;
+}
